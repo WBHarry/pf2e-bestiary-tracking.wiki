@@ -22,6 +22,22 @@ A few ways to get here aswell.
 * There's a macro included with the module that can open up a selected or targeted creature.
 * You can use a Module Setting to allow player and GMs to doubleclick creatures to view them in the Bestiary.
 
+# Revealing/Hiding Creature Properties (GM)
+Creature's properties like AC, HP and so on are shown with dashed borders around them initially for GMs. By left-clicking on them, their borders change to solid, signifying that they are now revealed to players. Left clicking again will hide the property once more. There is a module setting to make this colourised if you want a stronger distinction as GM.
+You can also click on the names of sections in the creature view to enable/disable everything in it 
+
+![image](https://github.com/user-attachments/assets/7a63e673-01fe-4744-9c7d-fde0cad002f6)
+
+From the three-dot menu you can also reveal/hide everything about a creature.
+
+![image](https://github.com/user-attachments/assets/48881204-b10e-4d17-b92a-7a15194f29cf)
+
+# Misinformation (GM)
+You can rightclick on the distinct, singular propeties of a creature, like AC and HP. Doing so will let you enter fake information that players will see instead of the truth.
+You can also click on the Misinformation icon on list sections such as Attacks and Abilities to add new, fake properties that you can then reveal to players. These fake properties are removed by rightclicking them.
+
+![image](https://github.com/user-attachments/assets/209ccf63-d1e7-4ad5-810c-87593bd307f7)
+
 ## Save States (GM)
 From the three-dot menu in the Bestiary, you can save the current state of your Bestiary. 
 
