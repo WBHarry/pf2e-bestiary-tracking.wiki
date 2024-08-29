@@ -24,6 +24,7 @@ A few ways to get here aswell.
 
 # Revealing/Hiding Creature Properties (GM)
 Creature's properties like AC, HP and so on are shown with dashed borders around them initially for GMs. By left-clicking on them, their borders change to solid, signifying that they are now revealed to players. Left clicking again will hide the property once more. There is a module setting to make this colourised if you want a stronger distinction as GM.
+
 You can also click on the names of sections in the creature view to enable/disable everything in it 
 
 ![image](https://github.com/user-attachments/assets/7a63e673-01fe-4744-9c7d-fde0cad002f6)
