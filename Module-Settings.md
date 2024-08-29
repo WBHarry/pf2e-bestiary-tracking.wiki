@@ -52,6 +52,21 @@ The images shown in the Bestiary will use the creatures token art instead of the
 Enabling this will prevent players from being able to click on revealed Abilities and Passives to read their descriptions.
  
 # Bestiary Integration Settings
+Here you can customize the ways Foundry and the PF2E will automatically interact with the Bestiary.
+## Creature Registration
+### Combat Registration
+You can select either `Start Of Combat` or `On Creature Defeated`. If you do, then creatures will automatically be added to the Bestiary on that condition in a combat encounter.
+### Double Click Open (Requires useage of the libwrapper module)
+This setting lets players double left-click a creature to go directly to it's page in the Bestiary. GMs can do the same by holding the ALT key and double-clicking.
+As a requirement for this to work, all creatures in the Bestiary will have their ownership level set to `Limited` unless it's already higher. Usually all this does is allow players to read a creature's Description, but not it adds a lot more 😄 
+
+## Automatic Revealing
+Here you can select different properties of creatures that you want to be automatically revealed in the Bestiary to players when they are used.
 
 # General 
-## Mystify Token Names
+### Mystify Token Names
+Enabling this setting will make NPC creature tokens have their token names (that are shown in the Combat Tracker) changed based on their status in the Bestiary.
+* If they have not been added to the Bestiary, the name will be 'Unknown'.
+* If they are in the Bestiary but their named has not been revevealed, they will be 'Unknown'. (This has integration for PF2E Workbench if you want to use their NPC Mystification feature)
+* If they are in the Bestiary with their name revealed, their actual name will be shown.
+* If they are in the Bestiary and the GM has set Misinformation on their name, then that misinformation will be shown.
