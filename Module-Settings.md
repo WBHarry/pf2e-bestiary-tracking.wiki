@@ -64,7 +64,7 @@ Here you can customize the ways Foundry and the PF2E will automatically interact
 You can select either `Start Of Combat` or `On Creature Defeated`. If you do, then creatures will automatically be added to the Bestiary on that condition in a combat encounter.
 ### Double Click Open (Requires useage of the libwrapper module)
 This setting lets players double left-click a creature to go directly to it's page in the Bestiary. GMs can do the same by holding the ALT key and double-clicking.
-As a requirement for this to work, all creatures in the Bestiary will have their ownership level set to `Limited` unless it's already higher. Usually all this does is allow players to read a creature's Description, but not it adds a lot more 😄 
+As a requirement for this to work, all creatures in the Bestiary will have their ownership level set to `Limited` unless it's already higher. Usually all this does is allow players to read a creature's Description, but now it adds a lot more 😄 
 
 ## Automatic Revealing
 Here you can select different properties of creatures that you want to be automatically revealed in the Bestiary to players when they are used.
