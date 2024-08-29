@@ -1,7 +1,11 @@
 There are a lot of different, categorised module settings available to the Bestiary to customize the useage of it.
 
 # Vague Description Settings
-Vague Descriptions refers to displaying creature characteristics for players through descriptive words instead of exact numbers. The Pathfinder 2E labelings are used for this as standard, on the scale of Extreme|High|Moderate|Low|Terrible. The labels are calculated based on the Pathfinder 2E custom monster tables of values. (https://2e.aonprd.com/Rules.aspx?ID=2874&Redirected=1)
+Vague Descriptions refers to displaying creature characteristics for players through descriptive words instead of exact numbers. 
+
+![image](https://github.com/user-attachments/assets/ded40c21-cff9-4c0e-94e3-7f720a89bdbc)
+
+The Pathfinder 2E labelings are used for this as standard, on the scale of Extreme|High|Moderate|Low|Terrible. The labels are calculated based on the Pathfinder 2E custom monster tables of values. (https://2e.aonprd.com/Rules.aspx?ID=2874&Redirected=1)
 ## Vague Properties 
 This section in the menu lets you choose which creature properties, if any, you wish to have set as vague.
 
