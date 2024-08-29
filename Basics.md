@@ -50,7 +50,9 @@ This can be useful for various reasons. A few usecases could be:
 * Backup safety.
 
 To save your bestiary you first select a directory for the saves to be placed and loaded from. 
+
 **NOTE**: Currently this directory must only contain save states and no other files. Otherwise an error will be thrown preventing useage.
+
 With a directory chosen you simple give the save a name and optionally a background picture and then click `+ Create New Save Slot`.
 
 A save slot is not automatically saved, so if you wish to update it you simply return to the Save State menu and click the save icon on your active save slot.
