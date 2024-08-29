@@ -1,0 +1,1 @@
+So, you have a Bestiary available to you. Now what can you do with it?
