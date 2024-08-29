@@ -1,11 +1,56 @@
 There are a lot of different, categorised module settings available to the Bestiary to customize the useage of it.
 
 # Vague Description Settings
+Vague Descriptions refers to displaying creature characteristics for players through descriptive words instead of exact numbers. The Pathfinder 2E labelings are used for this as standard, on the scale of Extreme|High|Moderate|Low|Terrible. The labels are calculated based on the Pathfinder 2E custom monster tables of values. (https://2e.aonprd.com/Rules.aspx?ID=2874&Redirected=1)
+## Vague Properties 
+This section in the menu lets you choose which creature properties, if any, you wish to have set as vague.
+
+## Settings
+### Base Descriptions On Player Levels
+By default vague properties are shown based on the creature's own level, meaning how good it is at things compared to other creatures at its level.
+Enabling this setting makes the labels based on the character level of the player viewing them instead.
+
+------
+**Example**
+A standard pathfinder troll would normally base some vague descriptions on the expected pathfinder level statistics, and show: `AC: Moderate, HP: High`
+With the settings activated, it would depend on the player level instead.
+Player Level 3
+`AC: High HP: High`
+
+Player Level 7
+`AC: Low, HP: Moderate`
+
+Player Level 9
+`AC: Low, HP: Low`
+
+### Vague Misinformation Categories
+When you want to change a creature's AC, HP or other distinct values to misinformation you are usually prompted to write the text you want to be shown.
+With this setting enabled you are instead presented with a dropdown of the vague values (Extreme|High|Moderate|Low|Terrible).
 
 # Bestiary Labels
+The labels used for vague descriptions can be customized here. There are full labels that are used in places where there is sufficient space, and shorter labels that are used in places where there isn't enough space for the full ones.
 
 # Bestiary Appearance Settings
+Here you can customize what things are presented to players and GM in the Bestiary view, aswell as how they are interacted with.
+## Additional Creature Types
+Here you can add additional bookmarks to the Bestiary. You can select any Creature Traits known by the PF2E system to be treated as Creature Types by the Bestiary. You can add more Creature Traits to this selection by using the PF2E Settings for homebrew.
 
+## Optional Fields
+These are additional sections that can be added to the Creature View with values that can be revealed and hidden to players.
+
+## Detailed Information Toggles
+Here you can select types of information that you want more granual control over as a GM. For example, without `Attack Traits` selected, players will always see all traits an attack has when it's revealed to them. If you instead have it selected, they will be hidden with the ability to be revealed individually by you.
+
+## Contrast Revealed State
+By default, creature properties are shown with dashed borders around them in the GM view when they are hidden to players - and full, solid borders when they are revealed. Enabling this setting will use the cosen colours for fields that are Revealed and Hidden respectively to make it more strongly denoited.
+
+## General
+### Use Token Art
+The images shown in the Bestiary will use the creatures token art instead of the actor art.
+
+### Hide Ability Descriptions
+Enabling this will prevent players from being able to click on revealed Abilities and Passives to read their descriptions.
+ 
 # Bestiary Integration Settings
 
 # General 
