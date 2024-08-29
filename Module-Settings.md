@@ -18,6 +18,7 @@ Enabling this setting makes the labels based on the character level of the playe
 **Example**
 A standard pathfinder troll would normally base some vague descriptions on the expected pathfinder level statistics, and show: `AC: Moderate, HP: High`
 With the settings activated, it would depend on the player level instead.
+
 Player Level 3
 `AC: High HP: High`
 
