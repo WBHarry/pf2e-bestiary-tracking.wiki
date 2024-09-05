@@ -1,5 +1,5 @@
 This module utilizes module subtypes. What this means for users is that if the module is deactivated through the module management menu:
-* A folder called `BestiaryTracking` Bestiares will appear in the Journal directory. It holds the Bestiary data. Removing this is not recommended unless you don't plan to activate the module again with your previous data.
+* A folder called `BestiaryTracking` Bestiares will appear in the Journal directory. It holds the Bestiary data. Removing this is not recommended unless you don't want the previous Bestiary data.
 * Errors will show up in the console because the subtypes are no longer provided with the module deactivated. These are not dangerous, but probably very annoying.
 
 There is a simple way to avoid the error issue however. With the module enabled, use the `Deactivate Bestiary Tracking Module` macro. This macro will deactivate the module for you and store the Bestiary data in a way that won't cause errors. If you enable the module again, the data will be restored to the Bestiary again.
