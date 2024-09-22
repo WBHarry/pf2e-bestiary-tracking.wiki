@@ -8,6 +8,9 @@ A few ways available to do this.
 * You can set a hotkey from the Foundry Controls menu.
 ![image](https://github.com/user-attachments/assets/4867e0ca-9cf6-4a26-b908-cf236889bf1f)
 
+## Choosing A Visual Theme
+This is easily done individually for each player and GM by entering the module settings. Get your favorite theme going 🤖✌️
+![image](https://github.com/user-attachments/assets/3d22775e-4472-4e6a-871a-d339c7f022a4)
 
 ## Adding Creatures (GM)
 You can add creatures to the bestiary in a few ways.
