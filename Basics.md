@@ -1,3 +1,4 @@
+# General
 ## Opening The Bestiary
 A few ways available to do this.
 * There's a Bestiary Tracker button in the right-side actors menu next to the system Bestiary Compendium.
