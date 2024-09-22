@@ -33,11 +33,18 @@ Player Level 9
 When you want to change a creature's AC, HP or other distinct values to misinformation you are usually prompted to write the text you want to be shown.
 With this setting enabled you are instead presented with a dropdown of the vague values (Extreme|High|Moderate|Low|Terrible).
 
+### GM Sees Exact Values
+Normally the GM will see values as vague in the same way the players do. Activating this option makes the GM instead see the exact values.
+
 # Bestiary Labels
 The labels used for vague descriptions can be customized here. There are full labels that are used in places where there is sufficient space, and shorter labels that are used in places where there isn't enough space for the full ones.
 
-# Bestiary Appearance Settings
-Here you can customize what things are presented to players and GM in the Bestiary view, aswell as how they are interacted with.
+# Bestiary Contents Settings
+Here you can customize what things are present in the Bestiary and how they are presented.
+
+## Used Sections Of The Bestiary
+If you only wish to make use of the Bestiary for certain types of Actors, then you can disable the types you don't want it used for.
+
 ## Additional Creature Types
 Here you can add additional bookmarks to the Bestiary. You can select any Creature Traits known by the PF2E system to be treated as Creature Types by the Bestiary. You can add more Creature Traits to this selection by using the PF2E Settings for homebrew.
 
@@ -47,15 +54,25 @@ These are additional sections that can be added to the Creature View with values
 ## Detailed Information Toggles
 Here you can select types of information that you want more granual control over as a GM. For example, without `Attack Traits` selected, players will always see all traits an attack has when it's revealed to them. If you instead have it selected, they will be hidden with the ability to be revealed individually by you.
 
+## Accompanying Journal
+There is a space in the welcome page of the Bestiary where a GM can drag in a journal. The idea is that this can allow them to present players with their own version of Recall Knowledge rules or anything else that they consider relevant to using the Bestiary. The label and image of how this is displayed can be customized here, or it can be disabled.
+
+## General
+### Bestiary Button In Actor Sheet
+You can enable adding a shortcut button in the header of Actor sheets that will take you to the Bestiary entry for the actor in question. If it doesn't have a bestiary entry, it will prompt for if you want it added.
+
+### Hide Ability Descriptions
+Enabling this will prevent players from being able to click on revealed Abilities and Passives to read their descriptions.
+
+# Bestiary Appearance Settings
+Here you can customize what things are presented to players and GM in the Bestiary view, aswell as how they are interacted with.
+
 ## Contrast Revealed State
 By default, creature properties are shown with dashed borders around them in the GM view when they are hidden to players - and full, solid borders when they are revealed. Enabling this setting will use the cosen colours for fields that are Revealed and Hidden respectively to make it more strongly denoited.
 
 ## General
 ### Use Token Art
 The images shown in the Bestiary will use the creatures token art instead of the actor art.
-
-### Hide Ability Descriptions
-Enabling this will prevent players from being able to click on revealed Abilities and Passives to read their descriptions.
  
 # Bestiary Integration Settings
 Here you can customize the ways Foundry and the PF2E will automatically interact with the Bestiary.
