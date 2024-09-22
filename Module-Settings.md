@@ -70,7 +70,7 @@ Here you can customize what things are presented to players and GM in the Bestia
 ## Avatar Settings
 The avatar, that is the image, of a creature shown in the Bestiary can have different filters applied to it to achieve various effects. Here you can select filters that you wish to have applied by default to the various types of entities in the Bestiary when they are first added.
 Additionally you can select the default image shown when the `hidden` filters is used for each type of entity.
-These settings can be changed individually on any entity in the Bestiary from the Avatar Menu.
+These settings can be changed individually on any entity in the Bestiary from the [Avatar Menu](https://github.com/WBHarry/pf2e-bestiary-tracking/wiki/Basics#avatar-menu---filters).
 
 ## Bestiary Category Customization
 The Bestiary main page lets you change between viewing the different types of entities within it. Here you can change the labels and pictures for those categories from their defaults of Creatures/NPC Gallery/Hazards.
