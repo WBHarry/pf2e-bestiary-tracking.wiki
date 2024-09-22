@@ -22,6 +22,14 @@ A few ways to get here aswell.
 * There's a macro included with the module that can open up a selected or targeted creature.
 * You can use a Module Setting to allow player and GMs to doubleclick creatures to view them in the Bestiary.
 
+## Avatar Menu - Filters
+You can enter a menu to change how the avatar of a creature is displayed with a few options.
+- Revealed. The creature image is revealed fully.
+- Outline. The completly dark outline of the creature is shown.
+- Hidden. An alternative image is shown. There is a module setting default hidden image, but you can also set a specific one for the creature in this menu.
+- Sepia. Adds an aged, colourised filter over the image.
+![image](https://github.com/user-attachments/assets/4dd3aae2-bc38-468a-b4a9-ca0d64c8c791)
+
 # Revealing/Hiding Creature Properties (GM)
 Creature's properties like AC, HP and so on are shown with dashed borders around them initially for GMs. By left-clicking on them, their borders change to solid, signifying that they are now revealed to players. Left clicking again will hide the property once more. There is a module setting to make this colourised if you want a stronger distinction as GM.
 
