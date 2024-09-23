@@ -51,22 +51,15 @@ You can also click on the Misinformation icon on list sections such as Attacks a
 
 ![image](https://github.com/user-attachments/assets/209ccf63-d1e7-4ad5-810c-87593bd307f7)
 
-## Save States (GM)
-From the three-dot menu in the Bestiary, you can save the current state of your Bestiary. 
-
-![image](https://github.com/user-attachments/assets/85ed97b3-cf6b-478b-8d87-d791f0cf0a37)
+## Change Bestiary (GM)
+From the three-dot menu in the Bestiary, you can create alternative Bestiaries and change between them.
+![image](https://github.com/user-attachments/assets/d5c0deb3-073d-4b0c-8b36-494f68d5f7ba)
 
 This can be useful for various reasons. A few usecases could be:
 * You are running the current world for multiple different groups and want to keep their Bestiary knowledge separate.
-* You finish a campaign with some player characters, and then move on to another campaign world with the same characters and wish to retain the Bestiary knowledge they had.
-* Backup safety.
+* You might prefer to keep different Bestiaries for different sections of the world in a large campaign.
 
-To save your bestiary you first select a directory for the saves to be placed and loaded from. 
+Simply click to create a new bestiary, then swap between them with a single click. You can edit the name an background image of a Bestiary in the edit menu.
+![image](https://github.com/user-attachments/assets/e7bd5912-d116-4193-ade8-06eadab4dfac)
 
-**NOTE**: Currently this directory must only contain save states and no other files. Otherwise an error will be thrown preventing useage.
-
-With a directory chosen you simple give the save a name and optionally a background picture and then click `+ Create New Save Slot`.
-
-A save slot is not automatically saved, so if you wish to update it you simply return to the Save State menu and click the save icon on your active save slot.
-Clicking on another created save slot will let you load into that one instead. 
 
