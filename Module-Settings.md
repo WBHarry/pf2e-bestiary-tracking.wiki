@@ -85,14 +85,24 @@ The images shown in the Bestiary will use the creatures token art instead of the
 # Bestiary Integration Settings
 Here you can customize the ways Foundry and the PF2E will automatically interact with the Bestiary.
 ## Creature Registration
+### NPC Registration
+Here you select which method to use to distinguish which NPC Actors the bestiary should consider as NPCs. By default this is NPCs with Unique rarity, but it can also be set to check for the NPC trait that the module has added.
 ### Combat Registration
 You can select either `Start Of Combat` or `On Creature Defeated`. If you do, then creatures will automatically be added to the Bestiary on that condition in a combat encounter.
 ### Double Click Open (Requires useage of the libwrapper module)
 This setting lets players double left-click a creature to go directly to it's page in the Bestiary. GMs can do the same by holding the ALT key and double-clicking.
 As a requirement for this to work, all creatures in the Bestiary will have their ownership level set to `Limited` unless it's already higher. Usually all this does is allow players to read a creature's Description, but now it adds a lot more 😄 
 
-## Automatic Revealing
+
+
+## Auto Reveal When Used
 Here you can select different properties of creatures that you want to be automatically revealed in the Bestiary to players when they are used.
+
+## Default Hidden From Players
+Here you can select things in the Bestiary to have hidden from players by default when they are added. This can be usefull since you may wish to do some setup on NPC characters, or don't wish players to see newly created NPC Categories right away.
+
+## Default Revealed Properties
+Here you can select certain propeties for the different types of bestiary entities that you wish to revealed for players right away when they are added to the Bestiary. Perhaps you want the name known right away aswell as their traits and level. 
 
 # General 
 ### Mystify Token Names
@@ -101,3 +111,6 @@ Enabling this setting will make NPC creature tokens have their token names (that
 * If they are in the Bestiary but their named has not been revevealed, they will be 'Unknown'. (This has integration for PF2E Workbench if you want to use their NPC Mystification feature)
 * If they are in the Bestiary with their name revealed, their actual name will be shown.
 * If they are in the Bestiary and the GM has set Misinformation on their name, then that misinformation will be shown.
+
+### Bestiary Theme
+Here players and GMs can select their visual theme for the Bestiary.
