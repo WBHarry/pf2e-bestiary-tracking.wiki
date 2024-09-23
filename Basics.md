@@ -13,14 +13,17 @@ A few ways available to do this.
 This is easily done individually for each player and GM by entering the module settings. Get your favorite theme going 🤖✌️
 ![image](https://github.com/user-attachments/assets/3d22775e-4472-4e6a-871a-d339c7f022a4)
 
-## Adding Creatures (GM)
-You can add creatures to the bestiary in a few ways.
+## Adding Entities (GM)
+You can add entities to the bestiary in a few ways.
 * Open the bestiary and drag an actor from the right-side actors menu into it.
-* There's a macro included with the module that can add a selected or targeted creature.
+* There's a macro included with the module that can add a selected or targeted entities.
 * You can set a hotkey from the Foundry Controls menu to add a creature.
-* You can use a Module Setting for automatically adding creatures during combat (see the Module's Settings section.)
+* You can use a Module Setting for automatically adding entities during combat (see the Module's Settings section.)
 
-## Viewing Creatures
+Avatars are by default considered NPCs in the Bestiary if they have `Unique` rarity. This can be changed in the module settings if you prefer tagging your NPCs with the ´NPC´ trait.
+(The system uses the same Actor type for creatures and NPCs, so there has to be an identifier for them)
+
+## Viewing Entities
 A few ways to get here aswell.
 * Open the bestiary and navigate the bookmark tabs on the left and click on creatures.
 * There's a macro included with the module that can open up a selected or targeted creature.
