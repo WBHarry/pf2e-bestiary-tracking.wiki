@@ -20,6 +20,7 @@ You can add entities to the bestiary in a few ways.
 * You can set a hotkey from the Foundry Controls menu to add a creature.
 * You can use a Module Setting for automatically adding entities during combat (see the Module's Settings section.)
 
+**Regarding NPCs**
 Avatars are by default considered NPCs in the Bestiary if they have `Unique` rarity. This can be changed in the module settings if you prefer tagging your NPCs with the ´NPC´ trait.
 (The system uses the same Actor type for creatures and NPCs, so there has to be an identifier for them)
 
